@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARTLIFE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <div class="titlebar">
+            <div class="titlebar-left">
+                <img src="icon.png" class="titlebar-icon">
+                <span>PARTLIFE</span>
+            </div>
+        </div>
+
+        <div class="main-container">
+            
+            <aside class="sidebar">
+                <div class="sidebar-top">
+                    <div class="logo-area">
+                        <img src="logoPARTLIFE.png" class="logo-img">
+                        <div class="logo-text"></div>
+                    </div>
+                    <nav class="nav">
+                        <button class="nav-item active" onclick="showSection('dashboard')">Dashboard</button>
+                        <button class="nav-item" onclick="showSection('lembretes')">Lembretes</button>
+                        <button class="nav-item" onclick="showSection('passwords')">Passwords</button>
+                        <button class="nav-item" onclick="showSection('emails')">Emails</button>
+                        <button class="nav-item" onclick="showSection('definicoes')">Definições</button>
+                        <button class="nav-item" onclick="showSection('serverhost')">ServerHost</button>
+                    </nav>
+                </div>
+                <div class="sidebar-bottom">
+                    <button class="pin-btn">Entrar com PIN</button>
+                </div>
+            </aside>
+
+            <main class="main">
+                <div id="content">
+                    </div>
+            </main>
+
+        </div>
+    </div>
+    <script src="renderer.js"></script>
+</body>
+</html>

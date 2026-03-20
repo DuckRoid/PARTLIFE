@@ -1,0 +1,47 @@
+{
+  "name": "partlife",
+  "version": "1.0.1",
+  "description": "Gestor PARTLIFE com Auto-Update",
+  "main": "main.js",
+  "author": "SHOPART",
+  "license": "ISC",
+  "type": "commonjs",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^41.0.3",
+    "electron-builder": "^26.8.1"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.3"
+  },
+  "build": {
+    "appId": "com.partlife.app",
+    "productName": "PARTLIFE",
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "DuckRoid",
+        "repo": "PARTLIFE"
+      }
+    ],
+    "extraResources": [
+      "ServidorHostCaseiro/**"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "favicon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "installerIcon": "favicon.ico",
+      "uninstallerIcon": "favicon.ico"
+    }
+  }
+}
